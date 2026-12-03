@@ -1,0 +1,12 @@
+{
+  "template": "atomic-search",
+  "templateVersion": "3.67.0",
+  "createdWith": "create-ui@0.3.1",
+  "createdOn": "2026-12-02T16:08:11.420Z",
+  "dependencies": {
+    "@coveo/atomic": "3.67.0",
+    "@coveo/headless": "3.60.0"
+  },
+  "node": "24.14.0",
+  "packageManager": "npm"
+}
