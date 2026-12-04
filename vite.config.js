@@ -32,4 +32,13 @@ export default defineConfig({
   server: {
     open: true,
   },
+  // Two pages: the search page and the Pokemon detail page.
+  build: {
+    rollupOptions: {
+      input: {
+        main: resolve('index.html'),
+        detail: resolve('detail.html'),
+      },
+    },
+  },
 });

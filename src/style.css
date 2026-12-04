@@ -57,3 +57,24 @@
 .app-nav a:hover {
   text-decoration: underline;
 }
+
+/* Pokemon detail page */
+.detail-page {
+  max-width: 900px;
+  margin: 1.5rem auto;
+  padding: 0 1.5rem;
+  font-family: var(--sample-font);
+}
+
+.detail-page .back-link {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--sample-accent);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.detail-label {
+  font-weight: 600;
+  margin-right: 0.25rem;
+}

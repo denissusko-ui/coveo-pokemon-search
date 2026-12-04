@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <title>Pokémon Detail</title>
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="brand">
+        <img src="/coveo-logo.svg" alt="Coveo" width="119" height="30" />
+        <h1>Pokémon Detail</h1>
+      </div>
+    </header>
+
+    <main class="detail-page">
+      <a class="back-link" href="/">&larr; Back to search</a>
+
+      <atomic-search-interface reflect-state-in-url="false" fields-to-include='["pokemonimage","pokedexnumber","pokemonname","pokemontype","pokemongeneration"]'>
+        <atomic-result-list display="list" image-size="large" number-of-placeholders="1">
+          <atomic-result-template>
+            <template>
+              <atomic-result-section-visual>
+                <atomic-result-image field="pokemonimage"></atomic-result-image>
+              </atomic-result-section-visual>
+              <atomic-result-section-title>
+                <atomic-field-condition if-defined="pokemonname"><atomic-result-text field="pokemonname"></atomic-result-text></atomic-field-condition>
+                <atomic-field-condition if-not-defined="pokemonname"><atomic-result-text field="title"></atomic-result-text></atomic-field-condition>
+              </atomic-result-section-title>
+              <atomic-result-section-title-metadata>
+                #<atomic-result-text field="pokedexnumber"></atomic-result-text>
+              </atomic-result-section-title-metadata>
+              <atomic-result-section-bottom-metadata>
+                <atomic-result-fields-list>
+                  <span class="detail-label">Type:</span>
+                  <atomic-result-multi-value-text field="pokemontype"></atomic-result-multi-value-text>
+                  <span class="detail-label">Generation:</span>
+                  <atomic-result-text field="pokemongeneration"></atomic-result-text>
+                </atomic-result-fields-list>
+              </atomic-result-section-bottom-metadata>
+              <atomic-result-section-excerpt>
+                <atomic-result-text field="excerpt"></atomic-result-text>
+              </atomic-result-section-excerpt>
+              <atomic-result-section-actions>
+                <atomic-result-link>
+                  Full Pokédex entry on pokemondb.net
+                  <a slot="attributes" target="_blank"></a>
+                </atomic-result-link>
+              </atomic-result-section-actions>
+            </template>
+          </atomic-result-template>
+        </atomic-result-list>
+        <atomic-no-results></atomic-no-results>
+      </atomic-search-interface>
+    </main>
+
+    <script type="module" src="/src/detail.js"></script>
+  </body>
+</html>
