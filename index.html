@@ -45,7 +45,6 @@
             <atomic-facet field="pokemongeneration" label="Generation" sort-criteria="alphanumeric" number-of-values="9"></atomic-facet>
           </atomic-facet-manager>
         </atomic-layout-section>
-
         <atomic-layout-section section="main">
          <atomic-generated-answer></atomic-generated-answer> 
           <atomic-layout-section section="status">
@@ -57,12 +56,8 @@
                 expression="relevancy"
               ></atomic-sort-expression>
               <atomic-sort-expression
-                label="Newest"
-                expression="date descending"
-              ></atomic-sort-expression>
-              <atomic-sort-expression
-                label="Oldest"
-                expression="date ascending"
+                label="Pokédex number"
+                expression="pokedexnumber ascending"
               ></atomic-sort-expression>
             </atomic-sort-dropdown>
           </atomic-layout-section>
